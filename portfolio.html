@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Портфолио — Қалдарбек Жұлдызай</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Mono&family=PT+Sans:wght@400;700&family=PT+Serif:wght@700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark">ҚЖ</span>Жұлдызай</a>
+    <nav class="nav" id="nav" aria-label="Негізгі мәзір"><a href="index.html" data-link="home">Басты бет</a><a href="about.html" data-link="about">Мен туралы</a><a href="skills.html" data-link="skills">Дағдылар</a><a href="portfolio.html" data-link="portfolio" aria-current="page">Портфолио</a><a href="contact.html" data-link="contact">Байланыс</a></nav>
+    <div class="lang" role="group" aria-label="Тіл"><button type="button" data-lang="kk" aria-pressed="true">ҚАЗ</button><button type="button" data-lang="ru" aria-pressed="false">РУС</button><button type="button" data-lang="en" aria-pressed="false">ENG</button></div>
+    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Қараңғы режимге ауысу">☾</button>
+    <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Мәзір">☰</button>
+  </div>
+</header>
+<main class="page">
+
+<div class="wrap">
+  <div class="page-title">
+    <p class="eyebrow">Портфолио</p>
+    <h1>Жобалар, жетістіктер, сертификаттар</h1>
+  </div>
+</div>
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Жобалар және қоғамдық қызмет</p><h2>Не істедім</h2></div>
+    <div class="grid">
+      <div class="card">
+        <span class="kicker">Волонтерлік</span>
+        <h3>«Айна» волонтерлік ұйымы</h3>
+        <p>Ұйым мүшесі, 3 айлық тәжірибе.</p>
+        <ul class="list">
+          <li>Балалармен жұмыс істеу</li>
+          <li>Олардың білім алуына көмектесу</li>
+          <li>Сабақ оқу барысында қолдау көрсету</li>
+          <li>Қоғамдық және қайырымдылық бастамаларына қатысу</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="kicker">Университет</span>
+        <h3>Университеттегі кітап жобасы</h3>
+        <p>Жобаның ұйымдастырушылар тобының мүшесі. Университеттік жобаны ұйымдастыру жұмыстарына қатыстым.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Жетістіктер мен марапаттар</p><h2>Жүлделі орындар</h2></div>
+    <div class="filters" role="group" aria-label="Жетістіктерді сүзгілеу">
+      <button class="filter" type="button" data-filter="all" aria-pressed="true">Барлығы</button>
+      <button class="filter" type="button" data-filter="sport" aria-pressed="false">Спорт</button>
+      <button class="filter" type="button" data-filter="mind" aria-pressed="false">Олимпиада және сайыстар</button>
+    </div>
+    <div class="grid">
+      <div class="card award" data-cat="sport"><div class="place">II–III</div><div><b>Ауданаралық волейбол жарысы</b><span>II және III орын</span></div></div>
+      <div class="card award" data-cat="sport"><div class="place">III</div><div><b>Тоғызқұмалақ спорттық жарысы</b><span>III орын</span></div></div>
+      <div class="card award" data-cat="mind"><div class="place first">I</div><div><b>Химия, мектепішілік жарыс</b><span>I орын</span></div></div>
+      <div class="card award" data-cat="mind"><div class="place">II</div><div><b>Химия, аудандық жарыс</b><span>II орын</span></div></div>
+      <div class="card award" data-cat="mind"><div class="place">II</div><div><b>«Зерделі жүйріктер» сайысы</b><span>II орын</span></div></div>
+      <div class="card award" data-cat="mind"><div class="place">II</div><div><b>Информатика, аудандық жарыс</b><span>II орын</span></div></div>
+      <div class="card award" data-cat="mind"><div class="place first">I</div><div><b>«Қамар сұлу» кітабы бойынша жарыс</b><span>I орын</span></div></div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Сертификаттар</p><h2>Құжаттар</h2></div>
+    <div class="grid">
+      <div class="card"><span class="kicker">Сертификат</span><h3>Huawei: Overview of AI</h3><p>Жасанды интеллектке шолу бойынша сертификат.</p></div>
+      <div class="card"><span class="kicker">Марапаттар</span><h3>Жарыстар сертификаттары</h3><p>Химия, информатика, спорттық және зияткерлік жарыстардағы жетістіктерге берілген марапаттар мен сертификаттар.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <span>© 2026 Қалдарбек Жұлдызай · Narxoz University</span>
+    <span>Сайт жасанды интеллект көмегімен әзірленді</span>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
